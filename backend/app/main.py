@@ -1,7 +1,13 @@
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+
 from app.routes.itinerary import router as itinerary_router
+from app.database import supabase
+from app.routes.auth import router as auth_router
+from app.routes.saved_trips import router as saved_trips_router
+from app.routes.destination_images import router as destination_images_router
+from app.routes.packing import router as packing_router
 
 app = FastAPI(
     title="Personalized Travel Itinerary Planner",
@@ -18,6 +24,12 @@ app.add_middleware(
 )
 
 app.include_router(itinerary_router, prefix="/api")
+app.include_router(auth_router, prefix="/api")
+app.include_router(saved_trips_router, prefix="/api")
+app.include_router(destination_images_router, prefix="/api")
+app.include_router(packing_router, prefix="/api")
+
+
 
 @app.get("/")
 def home():
@@ -25,6 +37,20 @@ def home():
         "message": "Travel Planner API is running!"
     }
 
+
 @app.get("/health")
 def health_check():
-    return {"status": "healthy"}
+    try:
+        supabase.table("test_connection").select("*").limit(1).execute()
+
+        return {
+            "status": "healthy",
+            "database": "connected"
+        }
+
+    except Exception as e:
+        return {
+            "status": "healthy",
+            "database": "disconnected",
+            "error": str(e)
+        }
