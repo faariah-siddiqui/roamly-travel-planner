@@ -15,7 +15,7 @@ Powered by Google Gemini AI, the application creates customized travel experienc
 |---|---|
 | 🌐 Live Application | [Launch Roamly](https://roamly-travel-planner-9cvy8r3ry-roamly-project.vercel.app/) |
 | 📂 Source Code | [GitHub Repository](https://github.com/faariah-siddiqui/roamly-travel-planner) |
-| 📘 Project Documentation | [View Documentation](./Roamly_Project_Documentation.docx) |
+| 📘 Project Documentation | [View Documentation](https://docs.google.com/document/d/1p-FZRaM0Ni7ypc-TArQOs2tsI13qnM6a/edit?usp=sharing) |
 | 🎬 Project Demo | [Watch Demonstration Video](https://drive.google.com/file/d/1s9_JCUFqJ7sPmUSyZVxpLbKk2-d-3U3R/view?usp=drivesdk) |
 | ⚙️ Backend API | [Explore Swagger Documentation](https://roamly-travel-planner.onrender.com/docs) |
 
