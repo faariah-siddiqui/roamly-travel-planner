@@ -5,7 +5,7 @@
 
 Roamly brings intelligent travel planning into one place. From discovering destinations to generating personalized itineraries and organizing packing lists, Roamly helps turn travel ideas into well-organized journeys.
 
-Powered by **Google Gemini AI**, the application creates customized travel experiences based on destination, budget, duration, interests, number of travellers, and preferred travel pace.
+Powered by Google Gemini AI, the application creates customized travel experiences based on destination, budget, duration, interests, number of travellers, and preferred travel pace.
 
 ---
 
@@ -15,7 +15,7 @@ Powered by **Google Gemini AI**, the application creates customized travel exper
 |---|---|
 | 🌐 Live Application | [Launch Roamly](https://roamly-travel-planner-9cvy8r3ry-roamly-project.vercel.app/) |
 | 📂 Source Code | [GitHub Repository](https://github.com/faariah-siddiqui/roamly-travel-planner) |
-| 📘 Project Documentation | [View Documentation](Roamly_Project_Documentation.docx) |
+| 📘 Project Documentation | [View Documentation](./Roamly_Project_Documentation.docx) |
 | 🎬 Project Demo | [Watch Demonstration Video](https://drive.google.com/file/d/1s9_JCUFqJ7sPmUSyZVxpLbKk2-d-3U3R/view?usp=drivesdk) |
 | ⚙️ Backend API | [Explore Swagger Documentation](https://roamly-travel-planner.onrender.com/docs) |
 
@@ -178,9 +178,11 @@ npm run dev
 
 Open the local URL displayed in your terminal.
 
-*Windows PowerShell users can use `npm.cmd` instead of `npm` if script execution restrictions prevent npm from running.*
+**Note:** Windows PowerShell users can use `npm.cmd` instead of `npm` if script execution restrictions prevent npm from running.
 
-### 🔐 Environment Variables
+---
+
+## 🔐 Environment Variables
 
 The application requires configuration for:
 
